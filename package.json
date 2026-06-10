@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-product-catalog",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce platform",
+  "private": true,
+  "scripts": {
+    "install-all": "cd frontend && npm install && cd ../backend && mvn clean install",
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm run build"
+  }
+}
